@@ -1,0 +1,11 @@
+model,planner,task,episode,env_seed,model_seed,success,control_steps,truncated,exception,ever_grasped,first_grasp_step,consecutive_grasp,src_on_target,moved_correct_obj,moved_wrong_obj,gripper_close_fraction,mean_abs_xyz,plan_checks,phase_switches,regrasps,label_agreement,release_primitive_steps,vlm_calls,vlm_parse_failures,vlm_errors,vlm_latency_mean,video
+v3,oracle,widowx_spoon_on_towel,0,1100,greedy,False,60,True,,False,,False,False,True,False,0.25,0.0034361706050733748,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,1,1101,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0006332286795321337,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,2,1102,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0014186555727098969,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,3,1103,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0006719323895384768,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,4,1104,greedy,False,60,True,,False,,False,False,True,False,0.38333333333333336,0.005046063332527494,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,5,1105,greedy,False,60,True,,True,59,False,False,True,False,0.15,0.003576178179257647,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,6,1106,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0005006882262872914,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,7,1107,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0008743788995384473,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,8,1108,greedy,False,60,True,,False,,False,False,False,False,0.0,0.000557636868252486,12,0,0,1.0,0,,,,,
+v3,oracle,widowx_spoon_on_towel,9,1109,greedy,False,60,True,,False,,False,False,False,False,0.0,0.0009305689157954692,12,0,0,1.0,0,,,,,

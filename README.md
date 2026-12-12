@@ -24,6 +24,22 @@
 | v3 / Final | 0/10 | 5/10 | 25.0 |
 | 全量数据探究 | 0/10 | 0/10 | 0.0 |
 
+## 拓展实验：层级规划（推理时，不更新参数）
+
+B 类完成之后加了一组额外探索：保持 Base / Final 不变，在推理时加一层高层规划，把任务拆成"抓取 → 放置 → 松开"，由规划器决定每一步发给 OpenVLA 的指令。三种做法都试过：真值状态机、视觉语言模型判断、语言模型给候选子指令打分，另外加了一个手写的搬运技能作对照。
+
+结论：指令级的两条路都没有提高成功率（拆成子指令会让下发文本偏离策略训练时见过的完整任务指令）；唯一有效的是动作级的手写技能，它把 Base 从 7/40 提到 16/40（Fisher p=0.047）。全部在第二台机器上跑，v3 在那台机器上不可复现，因此这些数字不与上面的正式表并列。
+
+完整表格、失败机制与复现命令见 [`docs/实验报告.md`](docs/实验报告.md) 第 10 节，数据与逐步日志见 [`docs/AGENT_EXTENSION_RESULTS.md`](docs/AGENT_EXTENSION_RESULTS.md)。
+
+```bash
+bash scripts/run_agent_tune.sh            # 低层设置（开发种子）
+bash scripts/run_agent_formal_parallel.sh # 指令级规划器，第一版
+bash scripts/run_agent_formal_v2.sh       # 指令级规划器，第二版
+bash scripts/run_agent_reach_formal.sh    # 手写搬运技能，新种子
+bash scripts/run_agent_saycan_v2.sh       # SayCan 式语言打分
+```
+
 ## 怎么运行
 
 在仓库根目录执行。脚本使用本机的两个环境：

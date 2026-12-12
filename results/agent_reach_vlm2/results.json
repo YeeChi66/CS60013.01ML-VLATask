@@ -1,0 +1,19 @@
+[
+  {
+    "setting": "base_t2_reach_vlm2",
+    "task": "widowx_put_eggplant_in_basket",
+    "model": "base",
+    "planner": "reach",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 2,
+    "success_rate": 10.0,
+    "ci95": "3-30",
+    "ever_grasped": 8,
+    "place_given_grasp": "2/8",
+    "regrasps_mean": 0.05,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": 0.194875,
+    "exceptions": 0
+  }
+]

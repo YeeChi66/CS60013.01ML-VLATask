@@ -1,0 +1,9 @@
+setting,task,model,planner,instruction,episodes,successes,success_rate,ci95,ever_grasped,place_given_grasp,regrasps_mean,label_agreement_mean,vlm_latency_mean,exceptions,delta_pp_vs_ref,fisher_p_vs_ref
+base_flat,widowx_spoon_on_towel,base,flat,,20,4,20.0,8-42,6,4/6,,,,0,,
+base_flat,widowx_put_eggplant_in_basket,base,flat,,20,3,15.0,5-36,10,3/10,,,,0,,
+base_reach,widowx_spoon_on_towel,base,reach,,20,4,20.0,8-42,9,4/9,0.5,,,0,0.0,1.0
+base_reach,widowx_put_eggplant_in_basket,base,reach,,20,12,60.0,39-78,15,12/15,0.25,,,0,45.0,0.008
+v3_flat,widowx_spoon_on_towel,v3,flat,,20,0,0.0,0-16,3,0/3,,,,0,-20.0,0.106
+v3_flat,widowx_put_eggplant_in_basket,v3,flat,,20,3,15.0,5-36,3,3/3,,,,0,0.0,1.0
+v3_reach,widowx_spoon_on_towel,v3,reach,,20,3,15.0,5-36,4,3/4,0.1,,,0,-5.0,1.0
+v3_reach,widowx_put_eggplant_in_basket,v3,reach,,20,4,20.0,8-42,6,4/6,0.0,,,0,5.0,1.0

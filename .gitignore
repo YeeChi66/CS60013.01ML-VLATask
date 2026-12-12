@@ -15,3 +15,15 @@ data/
 
 # v1 LoRA weight exceeds GitHub's 100MB file limit. Its config and log stay.
 checkpoints/openvla_bridge_lora/best_adapter/adapter_model.safetensors
+
+# Agent extension runs: keep the aggregates and the code, not the per-step logs,
+# videos or server logs (they are archived separately, ~140 MB).
+results/agent_*/**/steps/
+results/agent_*/**/*.mp4
+results/agent_*/**/server*.log
+results/agent_*/**/*.log
+results/agent_*/run.log
+results/vlm_server.log
+.dsh_tmp.sh
+config/agent_env.local.sh
+results/agent_hover_dump/

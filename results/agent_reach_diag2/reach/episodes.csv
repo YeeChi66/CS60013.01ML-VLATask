@@ -1,0 +1,5 @@
+model,planner,gripper_mode,close_threshold,task,episode,env_seed,model_seed,success,control_steps,truncated,exception,ever_grasped,first_grasp_step,consecutive_grasp,src_on_target,moved_correct_obj,moved_wrong_obj,gripper_close_fraction,mean_abs_xyz,plan_checks,phase_switches,regrasps,servo_steps,label_agreement,release_primitive_steps,vlm_calls,vlm_parse_failures,vlm_errors,vlm_latency_mean,video
+base,reach,threshold,,widowx_put_eggplant_in_basket,0,2220,greedy,False,60,True,,False,,False,False,True,False,0.0,0.00370739458627464,0,0,0,0,,0,,,,,
+base,reach,threshold,,widowx_put_eggplant_in_basket,1,2221,greedy,True,32,False,,True,22,True,True,True,False,0.28125,0.009412439769334915,9,2,0,8,,1,,,,,
+base,reach,threshold,,widowx_put_eggplant_in_basket,2,2222,greedy,False,60,True,,False,,False,False,True,False,0.0,0.002880509142509491,0,0,0,0,,0,,,,,
+base,reach,threshold,,widowx_put_eggplant_in_basket,3,2223,greedy,False,60,True,,True,21,True,False,True,False,0.65,0.01877270078326766,38,1,0,38,,0,,,,,

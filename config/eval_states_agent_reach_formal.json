@@ -1,0 +1,33 @@
+{
+  "protocol": "Fresh seed block for the scripted reach primitive, chosen after the exploratory run on 1120-1139 / 2220-2239. Contiguous unused blocks: 1150-1169 for T1 and 2250-2269 for T2. Not used for any earlier tuning or evaluation.",
+  "image_resize": "lanczos3 256x256 before OpenVLA",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {"episode": 0, "env_seed": 1150}, {"episode": 1, "env_seed": 1151},
+      {"episode": 2, "env_seed": 1152}, {"episode": 3, "env_seed": 1153},
+      {"episode": 4, "env_seed": 1154}, {"episode": 5, "env_seed": 1155},
+      {"episode": 6, "env_seed": 1156}, {"episode": 7, "env_seed": 1157},
+      {"episode": 8, "env_seed": 1158}, {"episode": 9, "env_seed": 1159},
+      {"episode": 10, "env_seed": 1160}, {"episode": 11, "env_seed": 1161},
+      {"episode": 12, "env_seed": 1162}, {"episode": 13, "env_seed": 1163},
+      {"episode": 14, "env_seed": 1164}, {"episode": 15, "env_seed": 1165},
+      {"episode": 16, "env_seed": 1166}, {"episode": 17, "env_seed": 1167},
+      {"episode": 18, "env_seed": 1168}, {"episode": 19, "env_seed": 1169}
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {"episode": 0, "env_seed": 2250}, {"episode": 1, "env_seed": 2251},
+      {"episode": 2, "env_seed": 2252}, {"episode": 3, "env_seed": 2253},
+      {"episode": 4, "env_seed": 2254}, {"episode": 5, "env_seed": 2255},
+      {"episode": 6, "env_seed": 2256}, {"episode": 7, "env_seed": 2257},
+      {"episode": 8, "env_seed": 2258}, {"episode": 9, "env_seed": 2259},
+      {"episode": 10, "env_seed": 2260}, {"episode": 11, "env_seed": 2261},
+      {"episode": 12, "env_seed": 2262}, {"episode": 13, "env_seed": 2263},
+      {"episode": 14, "env_seed": 2264}, {"episode": 15, "env_seed": 2265},
+      {"episode": 16, "env_seed": 2266}, {"episode": 17, "env_seed": 2267},
+      {"episode": 18, "env_seed": 2268}, {"episode": 19, "env_seed": 2269}
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "setting": "base_t2_reach2",
+    "task": "widowx_put_eggplant_in_basket",
+    "model": "base",
+    "planner": "reach",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 9,
+    "success_rate": 45.0,
+    "ci95": "26-66",
+    "ever_grasped": 11,
+    "place_given_grasp": "9/11",
+    "regrasps_mean": 0.05,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": null,
+    "exceptions": 0
+  },
+  {
+    "setting": "v3_t2_reach2",
+    "task": "widowx_put_eggplant_in_basket",
+    "model": "v3",
+    "planner": "reach",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 6,
+    "success_rate": 30.0,
+    "ci95": "15-52",
+    "ever_grasped": 7,
+    "place_given_grasp": "6/7",
+    "regrasps_mean": 0.2,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": null,
+    "exceptions": 0,
+    "delta_pp_vs_ref": -15.0,
+    "fisher_p_vs_ref": 0.514
+  }
+]

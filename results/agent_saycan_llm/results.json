@@ -1,0 +1,19 @@
+[
+  {
+    "setting": "base_t2_saycan_llm",
+    "task": "widowx_put_eggplant_in_basket",
+    "model": "base",
+    "planner": "saycan",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 7,
+    "success_rate": 35.0,
+    "ci95": "18-57",
+    "ever_grasped": 7,
+    "place_given_grasp": "7/7",
+    "regrasps_mean": null,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": null,
+    "exceptions": 0
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "protocol": "Agent extension formal states. Next unused contiguous blocks after the B-class formal seeds (1110-1119, 2210-2219). Fixed before any agent run; not filtered by success. Development, sub-instruction probing and VLM prompt tuning use config/eval_states_b.json (1100-1109, 2200-2209) only.",
+  "image_resize": "lanczos3 256x256 before OpenVLA",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {"episode": 0, "env_seed": 1120}, {"episode": 1, "env_seed": 1121},
+      {"episode": 2, "env_seed": 1122}, {"episode": 3, "env_seed": 1123},
+      {"episode": 4, "env_seed": 1124}, {"episode": 5, "env_seed": 1125},
+      {"episode": 6, "env_seed": 1126}, {"episode": 7, "env_seed": 1127},
+      {"episode": 8, "env_seed": 1128}, {"episode": 9, "env_seed": 1129},
+      {"episode": 10, "env_seed": 1130}, {"episode": 11, "env_seed": 1131},
+      {"episode": 12, "env_seed": 1132}, {"episode": 13, "env_seed": 1133},
+      {"episode": 14, "env_seed": 1134}, {"episode": 15, "env_seed": 1135},
+      {"episode": 16, "env_seed": 1136}, {"episode": 17, "env_seed": 1137},
+      {"episode": 18, "env_seed": 1138}, {"episode": 19, "env_seed": 1139}
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {"episode": 0, "env_seed": 2220}, {"episode": 1, "env_seed": 2221},
+      {"episode": 2, "env_seed": 2222}, {"episode": 3, "env_seed": 2223},
+      {"episode": 4, "env_seed": 2224}, {"episode": 5, "env_seed": 2225},
+      {"episode": 6, "env_seed": 2226}, {"episode": 7, "env_seed": 2227},
+      {"episode": 8, "env_seed": 2228}, {"episode": 9, "env_seed": 2229},
+      {"episode": 10, "env_seed": 2230}, {"episode": 11, "env_seed": 2231},
+      {"episode": 12, "env_seed": 2232}, {"episode": 13, "env_seed": 2233},
+      {"episode": 14, "env_seed": 2234}, {"episode": 15, "env_seed": 2235},
+      {"episode": 16, "env_seed": 2236}, {"episode": 17, "env_seed": 2237},
+      {"episode": 18, "env_seed": 2238}, {"episode": 19, "env_seed": 2239}
+    ]
+  }
+}

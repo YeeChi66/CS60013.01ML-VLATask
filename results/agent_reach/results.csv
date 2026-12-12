@@ -1,0 +1,3 @@
+setting,task,model,planner,instruction,episodes,successes,success_rate,ci95,ever_grasped,place_given_grasp,regrasps_mean,label_agreement_mean,vlm_latency_mean,exceptions,delta_pp_vs_ref,fisher_p_vs_ref
+base_t2_reach,widowx_put_eggplant_in_basket,base,reach,,20,4,20.0,8-42,6,4/6,0.0,,,0,,
+v3_t2_reach,widowx_put_eggplant_in_basket,v3,reach,,20,3,15.0,5-36,7,3/7,0.05,,,0,-5.0,1.0

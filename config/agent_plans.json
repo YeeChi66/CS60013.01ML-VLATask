@@ -1,0 +1,33 @@
+{
+  "protocol": "Sub-instructions for the hierarchical planner. Chosen on the development seeds (config/eval_states_b.json) only. Freeze this file before the formal agent run. over_target_xy is the source-target xy distance (metres) below which the Oracle labels the scene C (held above target).",
+  "probe_candidates": {
+    "widowx_spoon_on_towel": {
+      "grasp": ["pick up the spoon", "grasp the spoon", "pick up spoon"],
+      "place": ["put the spoon on the towel", "place the spoon on the towel", "move the spoon to the towel"],
+      "release": ["release the spoon", "open the gripper", "drop the spoon on the towel"]
+    },
+    "widowx_put_eggplant_in_basket": {
+      "grasp": ["pick up the eggplant", "grasp the eggplant", "pick up eggplant"],
+      "place": ["put eggplant into yellow basket", "put the eggplant in the basket", "move the eggplant to the basket"],
+      "release": ["release the eggplant", "open the gripper", "drop the eggplant into the basket"]
+    }
+  },
+  "tasks": {
+    "widowx_spoon_on_towel": {
+      "obj": "spoon",
+      "target": "towel",
+      "grasp": "pick up the spoon",
+      "place": "put the spoon on the towel",
+      "release": "release the spoon",
+      "over_target_xy": 0.05
+    },
+    "widowx_put_eggplant_in_basket": {
+      "obj": "eggplant",
+      "target": "yellow basket",
+      "grasp": "pick up the eggplant",
+      "place": "put eggplant into yellow basket",
+      "release": "release the eggplant",
+      "over_target_xy": 0.06
+    }
+  }
+}

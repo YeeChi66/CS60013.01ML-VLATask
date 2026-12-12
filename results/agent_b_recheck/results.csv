@@ -1,0 +1,5 @@
+setting,task,model,planner,instruction,episodes,successes,success_rate,ci95,ever_grasped,place_given_grasp,regrasps_mean,label_agreement_mean,vlm_latency_mean,exceptions,delta_pp_vs_ref,fisher_p_vs_ref
+base,widowx_spoon_on_towel,base,flat,,10,0,0.0,0-28,5,0/5,,,,0,,
+base,widowx_put_eggplant_in_basket,base,flat,,10,4,40.0,17-69,4,4/4,,,,0,,
+v3,widowx_spoon_on_towel,v3,flat,,10,0,0.0,0-28,2,0/2,,,,0,0.0,1.0
+v3,widowx_put_eggplant_in_basket,v3,flat,,10,0,0.0,0-28,1,0/1,,,,0,-40.0,0.087

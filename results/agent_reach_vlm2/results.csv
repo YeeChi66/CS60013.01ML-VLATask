@@ -1,0 +1,2 @@
+setting,task,model,planner,instruction,episodes,successes,success_rate,ci95,ever_grasped,place_given_grasp,regrasps_mean,label_agreement_mean,vlm_latency_mean,exceptions
+base_t2_reach_vlm2,widowx_put_eggplant_in_basket,base,reach,,20,2,10.0,3-30,8,2/8,0.05,,0.194875,0

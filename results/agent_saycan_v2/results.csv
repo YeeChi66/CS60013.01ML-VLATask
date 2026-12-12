@@ -1,0 +1,3 @@
+setting,task,model,planner,instruction,episodes,successes,success_rate,ci95,ever_grasped,place_given_grasp,regrasps_mean,label_agreement_mean,vlm_latency_mean,exceptions,delta_pp_vs_ref,fisher_p_vs_ref
+base_t2_saycan_inertia,widowx_put_eggplant_in_basket,base,saycan,,20,7,35.0,18-57,7,7/7,,,,0,,
+base_t2_saycan_two_term,widowx_put_eggplant_in_basket,base,saycan,,20,7,35.0,18-57,7,7/7,,,,0,0.0,1.0

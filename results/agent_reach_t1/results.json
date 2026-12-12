@@ -1,0 +1,38 @@
+[
+  {
+    "setting": "base_t1_reach",
+    "task": "widowx_spoon_on_towel",
+    "model": "base",
+    "planner": "reach",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 6,
+    "success_rate": 30.0,
+    "ci95": "15-52",
+    "ever_grasped": 8,
+    "place_given_grasp": "6/8",
+    "regrasps_mean": 0.1,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": null,
+    "exceptions": 0
+  },
+  {
+    "setting": "v3_t1_reach",
+    "task": "widowx_spoon_on_towel",
+    "model": "v3",
+    "planner": "reach",
+    "instruction": "",
+    "episodes": 20,
+    "successes": 0,
+    "success_rate": 0.0,
+    "ci95": "0-16",
+    "ever_grasped": 3,
+    "place_given_grasp": "0/3",
+    "regrasps_mean": 0.15,
+    "label_agreement_mean": null,
+    "vlm_latency_mean": null,
+    "exceptions": 0,
+    "delta_pp_vs_ref": -30.0,
+    "fisher_p_vs_ref": 0.02
+  }
+]

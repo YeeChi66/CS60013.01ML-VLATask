@@ -1,0 +1,33 @@
+{
+  "protocol": "Agent extension DEVELOPMENT states for choosing inference settings (precision, gripper rule, sub-instructions, planner options). The B-class dev seeds (1100-1109, 2200-2209) plus the unused blocks 1140-1149 and 2240-2249. Disjoint from the B-class formal seeds (1110-1119, 2210-2219) and the agent formal seeds (1120-1139, 2220-2239).",
+  "image_resize": "lanczos3 256x256 before OpenVLA",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {"episode": 0, "env_seed": 1100}, {"episode": 1, "env_seed": 1101},
+      {"episode": 2, "env_seed": 1102}, {"episode": 3, "env_seed": 1103},
+      {"episode": 4, "env_seed": 1104}, {"episode": 5, "env_seed": 1105},
+      {"episode": 6, "env_seed": 1106}, {"episode": 7, "env_seed": 1107},
+      {"episode": 8, "env_seed": 1108}, {"episode": 9, "env_seed": 1109},
+      {"episode": 10, "env_seed": 1140}, {"episode": 11, "env_seed": 1141},
+      {"episode": 12, "env_seed": 1142}, {"episode": 13, "env_seed": 1143},
+      {"episode": 14, "env_seed": 1144}, {"episode": 15, "env_seed": 1145},
+      {"episode": 16, "env_seed": 1146}, {"episode": 17, "env_seed": 1147},
+      {"episode": 18, "env_seed": 1148}, {"episode": 19, "env_seed": 1149}
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {"episode": 0, "env_seed": 2200}, {"episode": 1, "env_seed": 2201},
+      {"episode": 2, "env_seed": 2202}, {"episode": 3, "env_seed": 2203},
+      {"episode": 4, "env_seed": 2204}, {"episode": 5, "env_seed": 2205},
+      {"episode": 6, "env_seed": 2206}, {"episode": 7, "env_seed": 2207},
+      {"episode": 8, "env_seed": 2208}, {"episode": 9, "env_seed": 2209},
+      {"episode": 10, "env_seed": 2240}, {"episode": 11, "env_seed": 2241},
+      {"episode": 12, "env_seed": 2242}, {"episode": 13, "env_seed": 2243},
+      {"episode": 14, "env_seed": 2244}, {"episode": 15, "env_seed": 2245},
+      {"episode": 16, "env_seed": 2246}, {"episode": 17, "env_seed": 2247},
+      {"episode": 18, "env_seed": 2248}, {"episode": 19, "env_seed": 2249}
+    ]
+  }
+}
